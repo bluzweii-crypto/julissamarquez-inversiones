@@ -1,4 +1,4 @@
-# Landing Page — Masterclass Presencial "Remates Judiciales Desde Cero"
+[[[# Landing Page — Masterclass Presencial "Remates Judiciales Desde Cero"
 
 Landing page estática para promocionar la masterclass presencial de 3 horas de Julissa Márquez.
 
@@ -73,3 +73,4 @@ Tipografías: Cormorant Garamond (títulos) e Inter (texto).
 - La sección de experiencia usa un carrusel con las 11 fotos: 3 por vista en escritorio, 2 en tablet y 1 en celular.
 - Toda la conversión se hace por WhatsApp.
 - No se incluyen testimonios ni resultados inventados.
+](https://github.com/bluzweii-crypto/julissamarquez-inversiones/blob/main/index.html)](https://github.com/bluzweii-crypto/julissamarquez-inversiones/blob/main/index.html)](https://github.com/bluzweii-crypto/julissamarquez-inversiones/blob/main/index.html)
