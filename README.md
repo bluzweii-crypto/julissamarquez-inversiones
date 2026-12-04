@@ -1,4 +1,4 @@
-# Landing Page â€” Julissa Marrquez | Inversiones Inmobiliarias
+# Landing Page â€” Julissa Marquez | Inversiones Inmobiliarias
 
 Landing page estÃ¡tica para promocionar la masterclass presencial de 3 horas de Julissa MÃ¡rquez.
 
